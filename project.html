@@ -92,9 +92,10 @@
             github: "https://github.com/MichaelGrassi/password-security-analyzer"
           },
           {
-            name: "Coming Soon",
-            desc: "",
-            github: "https://github.com/MichaelGrassi?tab=projects"
+            name: "PyFlowers",
+            desc: "Pixel art of a bunny holding a bouquet, drawn only with math: parametric curves, polar rose curves and the golden angle. Python runs right in the browser and reveals its code line by line as it draws.",
+            github: "https://github.com/MichaelGrassi/PyFlowers",
+            demo: "https://michaelgrassi.github.io/PyFlowers/"
           }
         ]
       },
@@ -135,6 +136,9 @@
           <p>${p.desc}</p>
         </div>
         <div class="project-card-actions">
+          ${p.demo ? `<a class="button button-outline" href="${p.demo}" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-play"></i><span>Live Demo</span>
+          </a>` : ''}
           <a class="button button-primary" href="${p.github}" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-github"></i><span>View on GitHub</span>
           </a>
